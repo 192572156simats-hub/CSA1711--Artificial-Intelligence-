@@ -1,0 +1,19 @@
+my_list = []
+
+my_list.insert(0, 1)
+print("After Add:", my_list)
+
+my_list.append(2)
+print("After Append:", my_list)
+
+my_list.extend([3, 4, 5])
+print("After Extend:", my_list)
+
+my_list.remove(3)
+print("After Remove:", my_list)
+
+my_list.pop()
+print("After Pop:", my_list)
+
+del my_list[0]
+print("After Delete:", my_list)
